@@ -5,6 +5,10 @@ Minimal, immutable, stateless post-quantum EIP-1271 owner for Safe Smart Account
 > **FOR RESEARCH PURPOSES ONLY — UNAUDITED.**  
 > This code and the upstream `lean-sphincs` R2 verifier are unaudited research software. Provided "as is", without warranty or liability of any kind (see [LICENSE](LICENSE)). **Do not deploy to mainnet or secure real funds.**
 
+## When You Need This
+
+On Ethereum Mainnet and any EVM chain activating **Hegotá** (`EIP-7851` + `EIP-8151`), Safe `v1.5.0+` owners won't need this contract: migrating an EOA in place disables `ecrecover` at the EVM level. Use `PQOwner` on chains that lag Hegotá, for Safe `<1.5.0` (legacy `bytes,bytes` EIP-1271), or for pure-PQ signers that never had an ECDSA key.
+
 ## Design
 
 - **55 lines of Solidity code**, zero storage slots, zero admin functions, zero `SSTORE`/`DELEGATECALL`/`CALLCODE`/`SELFDESTRUCT`, non-payable, Shanghai EVM target (matches EF's verifier).
