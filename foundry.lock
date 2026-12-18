@@ -1,0 +1,11 @@
+{
+  "lib/forge-std": {
+    "rev": "620536fa5277db4e3fd46772d5cbc1ea0696fb43"
+  },
+  "lib/lean-sphincs": {
+    "rev": "aa96d6bfe46a9eecdb9c34a983fd683049c750b3"
+  },
+  "lib/safe-smart-account": {
+    "rev": "bf943f80fec5ac647159d26161446ac5d716a294"
+  }
+}
